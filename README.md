@@ -31,6 +31,7 @@
 - [Метаотношения](docs/architecture/META_RELATIONS.md)
 - [Телеологическая инверсия](docs/architecture/TELEOLOGICAL_INVERSION.md)
 - [Социальная встроенность технологии и телеологии](docs/architecture/SOCIAL_EMBEDDING_OF_TECHNOLOGY_AND_TELEOLOGY.md)
+- [Иерархия, треугольник Паскаля и «точка сверху»](docs/HIERARCHY_AND_EMERGENCE_2026-12-26.md) (заметка)
 
 ## Литература
 
